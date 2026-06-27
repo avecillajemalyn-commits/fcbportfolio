@@ -1,0 +1,86 @@
+<!-- Comment. For notetaking. -->
+<!-- DOCTYPE informs browser that the file is an HTML File -->
+<!DOCTYPE html>
+<!-- html tells that the code inside is HTML -->
+<html>
+	<!-- head tag contains elements that cannot be seen on the webp and contains config/info about the website-->
+	<head>
+		<!-- meta tag contains info that will be used for the webp -->
+		<meta charset="utf-8">
+		<!-- meta tag will be used for mobile responsiveness -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!-- title tag is used to set the name of the webp -->
+		<title>Jema | Web Developer Portfolio</title>
+
+		<!-- Google Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+		<!-- Bootstrap Link -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+		<!-- Linking External CSS -->
+		<link rel="stylesheet" type="text/css" href="./index.css">
+	</head>
+
+	<!-- body tag contains the elements that is visible on the webp -->
+	<body>
+		<!-- div element is used to create a container in the webp -->
+			<!-- class is an ex. of an attribute used to identify an element -->
+				<!-- attributes are additional properties for elements -->
+		<div class = "container-fluid">
+			<!-- same with div -->
+				<!-- semantic HTML = have an idea of what the purpose is -->
+				<!-- non semantic = general code -->
+				<!-- mt-5 means margin-top 5 = 3 rem of margin -->
+			<section id = "landing" class= "text-center mt-5">
+				<!-- heading elements -->
+				<!-- h1 used to create header elements -->
+				<!-- 6 types of header (h1-h6) -->
+				<h1>Full Stack Web Developer</h1>
+
+				<!-- Paragraph elements: -->
+				<p>Hi! My name is <strong>Jema</strong> and I love building things from scratch</p>
+
+				<!-- image tag -->
+					<!-- peered tags = w/ closing tag -->
+					<!-- self closing tag = independent tags -->
+					<!-- src attribute = where we define the url of the img -->
+					<!-- ./ means that on the same folder -->
+				<img src="./images/Jema.jpg" id = "profile">
+
+				<!-- Hyperlink -->
+					<!-- Anchors allow to link to redirect another page of the webp -->
+					<!-- href attribute = hypertext ref = defines the destination -->
+				<a href="mailto:avecillajemalyn@gmail.com" class= "btn btn-success btn-lg mt-3">let's work together!</a>
+
+			</section>
+		</div>
+
+		<!-- Footer element used to contain footers -->
+		<footer class= "fixed-bottom">
+			<!-- target="_blank" is used so hyperlink clicked leads to new tab -->
+			<a href="https://zuitt.co/?referral=2402-org-ali" target="_blank">
+				<i class="fa-solid fa-globe"></i>
+			</a>
+
+			<a href="https://www.facebook.com/mae.avecilla.3/">
+				<i class="fa-brands fa-facebook"></i>
+			</a>
+
+			<a href="https://www.facebook.com/mae.avecilla.3/">
+				<i class="fa-brands fa-twitter"></i>
+			</a>
+
+			<a href="https://www.facebook.com/mae.avecilla.3/">
+				<i class="fa-brands fa-instagram"></i>
+			</a>
+		</footer>
+
+	<!-- Font Awesome -->
+	<script src="https://kit.fontawesome.com/bcba0bb1b3.js" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	</body>
+</html>
